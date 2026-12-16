@@ -10,17 +10,6 @@
 
 [项目介绍](https://fromnextworld.github.io/ai-native-game-harness/) · [开发者指南](https://fromnextworld.github.io/ai-native-game-harness/developers.html) · [架构说明](docs/AI_GAME_ENGINE_IDEOLOGY.html) · [版本发布](https://github.com/FromNextWorld/ai-native-game-harness/releases)
 
-## 开发动态与社区
-
-在小红书查看项目演示、开发视频和最新进展，或加入 QQ 群交流 AI 游戏、参与测试。
-
-- **小红书：[@小红鼠煮大汤圆](https://www.xiaohongshu.com/user/profile/65f497a500000000050094cf)**
-- **QQ 群：1043783217**
-
-<p align="center">
-  <img src="docs/assets/xiaotangyuan-qq-group.jpg" alt="小汤圆 QQ 群二维码，群号 1043783217" width="360">
-</p>
-
 ## 项目状态
 
 项目处于开发验证阶段。当前主线版本为 `1.2.0-dev.0`；`v1.1.0` 保留历史源码快照，不代表最新安装包或已完成全部玩家体验验收。

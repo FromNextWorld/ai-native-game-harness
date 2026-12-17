@@ -2,7 +2,7 @@
 
 - Task ID: `post-reply-game-action-20260831`
 - 状态：完成（源码已整理为独立提交；真实存档验收待用户执行）
-- 分支与 worktree：`feat/public-runtime-integration-20260903` / `F:\game\ai-native-game-harness`（用户明确要求整理、验证并提交现有功能）
+- 分支与 worktree：`feat/public-runtime-integration-20260903` / `<WORKTREE_ROOT>\ai-native-game-harness`（用户明确要求整理、验证并提交现有功能）
 - 目标：恢复回答完成后的游戏动作调度，同时保留现有 Work Orchestrator 后置干活链路。
 - 允许修改：
   - `plugins/xiaotangyuan-game/src/gateway/game-gateway.ts`

@@ -32,7 +32,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/qimidandapigu/ai-native-game-harness.git",
+    "url": "git+https://github.com/FromNextWorld/ai-native-game-harness.git",
     "directory": "plugins/dsh-work-orchestrator"
   },
   "publishConfig": {

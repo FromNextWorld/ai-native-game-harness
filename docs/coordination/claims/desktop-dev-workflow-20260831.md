@@ -2,7 +2,7 @@
 
 - Task ID: `desktop-dev-workflow-20260831`
 - 状态：已提交，完整源码启动验收待后续继续
-- 分支与 worktree：`feat/lightweight-desktop-dev` / `F:\game\ai-native-game-harness-dev-workflow-20260831`
+- 分支与 worktree：`feat/lightweight-desktop-dev` / `<WORKTREE_ROOT>\ai-native-game-harness-dev-workflow-20260831`
 - 目标：新增无需生成 NSIS 安装包的 Desktop 源码开发模式，并保留现有完整发行流程。
 - 允许修改：
   - `package.json`

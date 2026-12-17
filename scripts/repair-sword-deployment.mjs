@@ -8,8 +8,8 @@ import assert from 'node:assert/strict'
 
 const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const roots = [
-  'C:/Users/10354/AppData/Roaming/AI Native Game Harness 商业版/dsh-home/profiles/web/node_modules/@qimidandapigu/dsh-xiaotangyuan-game/dist',
-  'C:/Users/10354/AppData/Local/Programs/AI Native Game Harness/resources/runtime/node_modules/@qimidandapigu/dsh-xiaotangyuan-game/dist',
+  join(process.env.APPDATA || '', process.env.AGH_PROFILE_DIR || 'AI Native Game Harness', 'dsh-home/profiles/web/node_modules/@qimidandapigu/dsh-xiaotangyuan-game/dist'),
+  join(process.env.LOCALAPPDATA || '', 'Programs/AI Native Game Harness/resources/runtime/node_modules/@qimidandapigu/dsh-xiaotangyuan-game/dist'),
 ]
 const files = ['tools/skill-tools.js', 'tools/sword-formation-tools.js', 'runtime/tasks/sword-formation.js', 'gateway/game-gateway.js', 'runtime/agent/game-agent-session.js']
 const hash = p => existsSync(p) ? createHash('sha256').update(readFileSync(p)).digest('hex') : null

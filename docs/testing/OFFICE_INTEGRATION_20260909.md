@@ -28,7 +28,7 @@ node scripts/integrate-office-local.mjs install <prepared-stage>
 node scripts/integrate-office-local.mjs verify <prepared-stage>
 ```
 
-Used stage: `C:/game/ai-native-game-harness-worktrees/voice-diagnostics-20260909/.artifacts/office-integration-6Azziz`.
+Used stage: `<WORKTREE_ROOT>/ai-native-game-harness-worktrees/voice-diagnostics-20260909/.artifacts/office-integration-6Azziz`.
 Contains 91-file installation plan with pre/post SHA256, backup of replaced files, archive roundtrip hashes, frozen Work source/tests, and post-install verification. Installation refuses a running app/game, changed baseline, incompatible package dependency metadata or unexpected payload files; failed verification rolls back the batch.
 
 ## Release boundary — NOT complete

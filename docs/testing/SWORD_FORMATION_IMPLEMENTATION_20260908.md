@@ -64,8 +64,8 @@ TS 编排环绕、蓄力展开、分批发射、结果查询；Mod 只提供五�
 ```powershell
 pnpm --filter @qimidandapigu/dsh-xiaotangyuan-game run check
 pnpm --filter @qimidandapigu/dsh-xiaotangyuan-game exec vitest run test/sword-formation.test.ts
-& 'C:/Users/10354/.cache/dotnet-sdk/dotnet.exe' run --project games/stardew-valley/tests/projectiles/Projectile.Tests.csproj -c Release
-& 'C:/Users/10354/.cache/dotnet-sdk/dotnet.exe' build games/stardew-valley/adapter/StardewAgentMod.csproj -c Release -p:EnableModDeploy=false
+& '%USERPROFILE%/.cache/dotnet-sdk/dotnet.exe' run --project games/stardew-valley/tests/projectiles/Projectile.Tests.csproj -c Release
+& '%USERPROFILE%/.cache/dotnet-sdk/dotnet.exe' build games/stardew-valley/adapter/StardewAgentMod.csproj -c Release -p:EnableModDeploy=false
 ```
 
 ## 安装后真实验收（尚未执行）

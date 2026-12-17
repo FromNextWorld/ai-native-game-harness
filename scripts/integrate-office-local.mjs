@@ -7,8 +7,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 import { execFileSync } from 'node:child_process'
 
 const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const resources = 'C:/Users/10354/AppData/Local/Programs/AI Native Game Harness/resources'
-const data = 'C:/Users/10354/AppData/Roaming/AI Native Game Harness 商业版'
+const resources = join(process.env.LOCALAPPDATA || '', 'Programs/AI Native Game Harness/resources')
+const data = join(process.env.APPDATA || '', process.env.AGH_PROFILE_DIR || 'AI Native Game Harness')
 const bases = ['dsh-home', 'dsh-home-self-hosted'].map(x => join(data, x, 'profiles/web/node_modules'))
 bases.push(join(resources, 'runtime/node_modules'))
 const names = ['dsh-work-orchestrator', 'dsh-xiaotangyuan-game']

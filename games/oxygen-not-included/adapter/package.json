@@ -21,7 +21,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/qimidandapigu/ai-native-game-harness.git",
+    "url": "git+https://github.com/FromNextWorld/ai-native-game-harness.git",
     "directory": "games/oxygen-not-included/adapter"
   },
   "publishConfig": { "access": "public" },

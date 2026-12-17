@@ -33,8 +33,8 @@ User authorized reconciling the already installed patches into `integration/sour
 The system `dotnet` currently supplies only a runtime. Use the existing SDK in a command-scoped environment, not a machine-wide settings change:
 
 ```powershell
-$env:PATH = 'C:\Users\10354\.cache\dotnet-sdk;' + $env:PATH
-$env:DOTNET_ROOT = 'C:\Users\10354\.cache\dotnet-sdk'
+$env:PATH = '%USERPROFILE%\.cache\dotnet-sdk;' + $env:PATH
+$env:DOTNET_ROOT = '%USERPROFILE%\.cache\dotnet-sdk'
 pnpm --filter @qimidandapigu/dsh-xiaotangyuan-game run check
 dotnet run --project games/stardew-valley/tests/projectiles/Projectile.Tests.csproj -c Release
 dotnet build games/stardew-valley/adapter/StardewAgentMod.csproj -c Release -p:GamePath='C:/steam/steamapps/common/Stardew Valley' -p:EnableModDeploy=false -p:EnableModZip=false

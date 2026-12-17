@@ -19,5 +19,5 @@
 - 新原生接续覆盖普通召唤后砍树、先验失败保留原组、取消/过期/新组CAS、工作组拒绝覆盖；实际注册Skill工具及真实Agent→播放完成→Gateway→原生控制器均验证。外部模型/游戏为替身；音频门控验证不等于真人听感验收。
 - 用户确认退出后仍有5进程，安装脚本在写入前阻止；用户随后允许结束进程，但再次读取时已自行退出，不需要强杀。34目标文件更新完成并全部哈希一致。
 - Runtime43636（父74812）、Web57742、Gateway33145正常，新tgz为2d02b348…，活动Profile恢复依赖一致；星露谷未运行。原SpeechController/供应商扩展/app.asar/Mod配置及其他文件保留。
-- 报告：docs/testing/SWORD_CHOP_CLOCKWISE_20260912.md。证据根：C:/game/deepseekharness/output/sword-chop-clockwise-20260912；manifest/installed/runtime-verification位于stage-HJOClL。
+- 报告：docs/testing/SWORD_CHOP_CLOCKWISE_20260912.md。证据根：<WORKTREE_ROOT>/deepseekharness/output/sword-chop-clockwise-20260912；manifest/installed/runtime-verification位于stage-HJOClL。
 - 未提交、推送、制作新正式安装器或覆盖其他 dormant Profile；没有更新CI/发行硬门禁。真实麦克风、真实斧击和显卡画面仍需验收。

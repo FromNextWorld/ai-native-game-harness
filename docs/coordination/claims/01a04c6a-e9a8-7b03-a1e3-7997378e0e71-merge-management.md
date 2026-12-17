@@ -2,7 +2,7 @@
 
 - Task ID: `01a04c6a-e9a8-7b03-a1e3-7997378e0e71`
 - 状态：办公模块源码、正式 Profile 热部署、真实生成/打开验收、公开文档与官网更新均已完成；等待 commit 和 push。
-- 分支与 worktree：`task/automated-acceptance` / `C:\game\ai-native-game-harness-worktrees\automated-acceptance`
+- 分支与 worktree：`task/automated-acceptance` / `<WORKTREE_ROOT>\ai-native-game-harness-worktrees\automated-acceptance`
 - 目标：把真实游戏前的大部分验收自动化，把最终人工验收压缩到约 10 分钟。
 - 本任务实际改动：
   - `tests/integration/dual-session-e2e.test.ts`：真实 GameAgentSession + WorkOrchestratorService + Mock Game 的双 Session E2E。
@@ -35,10 +35,10 @@
   - `git diff --check`：通过，仅显示既有 Windows CRLF 提示。
 - 本轮办公源码修改：`plugins/dsh-work-orchestrator/**`、`plugins/xiaotangyuan-game/src/runtime/agent/game-agent-session.ts`、两个办公工具 patch，以及 `integrations/xiaotangyuan/manifest.json` 的 Work 期望版本 `0.1.3`。未修改 lockfile、安装包配置、网站、公共 STATUS 或远端分支。
 - 人工仍需确认：真实麦克风与语音服务、星露谷中气泡位置/语音结束后约 5 秒消失、游戏不中断、主动简短汇报、最终 HTML 在系统浏览器真实打开。
-- 正式环境真实验收（2026-08-31）：玩家可见首句 2ms 返回“好的，我收到啦，先让我看看。”；后台 Work Session `dsh-work-8337cffb-a3b4-49d3-ad5b-69cee74f9a47` 成功调用 `write` 和 `pwsh Start-Process`，生成并打开 `C:\Users\10354\AppData\Local\AI Native Game Harness\work-orchestrator\workspace\office-production-success.html`；随后同一存档询问进度仍复用该 Work Session。
+- 正式环境真实验收（2026-08-31）：玩家可见首句 2ms 返回“好的，我收到啦，先让我看看。”；后台 Work Session `dsh-work-8337cffb-a3b4-49d3-ad5b-69cee74f9a47` 成功调用 `write` 和 `pwsh Start-Process`，生成并打开 `%USERPROFILE%\AppData\Local\AI Native Game Harness\work-orchestrator\workspace\office-production-success.html`；随后同一存档询问进度仍复用该 Work Session。
 - 正式环境根因修复：Profile 中 hoisted 的重复 `@deepseek-ai` 核心包造成 Agent Loop 与 ToolRuntime 的私有调度 Symbol 不同，模型已发出 `write` 却在执行前报 `Cannot read properties of undefined (reading 'prepare')`。现将 Profile 的 `node_modules/@deepseek-ai` 统一 Junction 到桌面内置 Runtime；原目录可恢复备份在 `.artifacts/office-runtime/profile-deepseek-backup-20260831-1628`。
-- 正式资源：Work `0.1.3` 与小汤圆 `0.7.9` 最终 tgz 已复制到已安装 Desktop `resources/plugins`，源码/安装文件哈希一致；损坏的旧 memory SQLite 备份在 `C:\Users\10354\AppData\Local\XiaoTangYuan\profiles\default\corrupt-memory-backup-20260831-160718`。
-- 2026-08-31 20:35 正式环境复测：玩家可见首句 1ms 返回“好的，我收到啦，先让我看看。”；后台只创建并执行一轮 Work Session `dsh-work-1ae1c61d-8d04-41d5-9acb-756c7079d9c1`，成功调用 `Invoke-WebRequest`、`write` 与准确指向成果的 `Start-Process`，生成并打开 `C:\Users\10354\AppData\Local\AI Native Game Harness\work-orchestrator\workspace\test-page.html`；Session 状态回到 `[Work · 等待反馈]`，玩家收到简短“有新进展”通知，无验证修复轮。
+- 正式资源：Work `0.1.3` 与小汤圆 `0.7.9` 最终 tgz 已复制到已安装 Desktop `resources/plugins`，源码/安装文件哈希一致；损坏的旧 memory SQLite 备份在 `%USERPROFILE%\AppData\Local\XiaoTangYuan\profiles\default\corrupt-memory-backup-20260831-160718`。
+- 2026-08-31 20:35 正式环境复测：玩家可见首句 1ms 返回“好的，我收到啦，先让我看看。”；后台只创建并执行一轮 Work Session `dsh-work-1ae1c61d-8d04-41d5-9acb-756c7079d9c1`，成功调用 `Invoke-WebRequest`、`write` 与准确指向成果的 `Start-Process`，生成并打开 `%USERPROFILE%\AppData\Local\AI Native Game Harness\work-orchestrator\workspace\test-page.html`；Session 状态回到 `[Work · 等待反馈]`，玩家收到简短“有新进展”通知，无验证修复轮。
 - 正式环境部署哈希：源码、Desktop Runtime、正式 Profile 的 `work-orchestrator-service.js` 均为 `B36C7F3E37446323F2A8AB9B9BD84621CF845EB967C60D1E951127847C01CD7F`；本次可恢复备份在 `.artifacts/office-runtime/deploy-20260831-203430/backup`。
 - 最终回归：Work 7/7，小汤圆 103/103，Integration 33/33，Platform 21/21，`git diff --check` 通过（仅 CRLF 提示）。
 - 官网本地浏览器检查：玩家页与开发者页均无横向溢出、无控制台警告/错误；玩家 Work 区未出现 `Worker DSH Session`、`COMPANION SESSION` 或 `WORKER SESSION`。

@@ -26,7 +26,7 @@
 ## 2026-09-13 用户授权本任务整合
 
 - 用户明确说“那请整合把”：由当前任务合并已安装的实时状态/HUD/停止反馈与待装的砍树增强，重新回归后增量更新。仍不提交/推送，不跨任务派发消息或新建子代理。
-- 已核实来源：`C:/game/deepseekharness/.artifacts/sword-screen-merged-20260912` 的真实源码、基线源码和验证记录；其DLL和已安装版均为ec17a03e...。不能把生成的JS当唯一源代码交接。
+- 已核实来源：`<WORKTREE_ROOT>/deepseekharness/.artifacts/sword-screen-merged-20260912` 的真实源码、基线源码和验证记录；其DLL和已安装版均为ec17a03e...。不能把生成的JS当唯一源代码交接。
 - 合并位置仍为本任务source-unified工作区；保留所有既有改动。先保存本任务前态，再三方合并screen基线、当前strength源码、screen候选；仅改涉及的生产/测试文件及当前claim/验收报告。
 - 新不变量：保留HUD实时冷却、观察两入口、历史状态过期保护、急停回执的live.screenLabel；同时保留连续斧击预算、真实倒树数、召唤接续、顺时针4正4背、首轮正常回复/播放完成门控、Work与学习原有边界。
 - 验证：先以合并后的同一测试套件在已安装screen原生实现运行倒树反证；再合并实现通过；联合screen原生33/控制器229与strength倒树/取消、TS真实Agent/Gateway/工具/上下文/语音/Work回归。外部游戏/模型为模拟，真实语音游戏未测；不变更供应商/账号/模型/存档，不扩充CI或正式安装包。
@@ -41,14 +41,14 @@
 - 未把其他DST学习候选顺带发布；其安装JS仍是旧基线。本轮未跨任务调度、未修改其他任务claim、未提交/推送。
 - 当前已安装screen原生源码的同一倒树测试：2个目标断言失败、捕鱼/战斗2通过；旧版8击伤8棵倒0棵。合并后19个测试文件174通过、0失败、0跳过；33原生画面、229控制器/回环WebSocket、21作用范围通过；TS和Mod编译通过、Mod0警告0错误。
 - 全套首次执行2例因旧隔离目录测试数据路径不存在失败，记录test-layout-failure.json；已通过显式AGH_PROJECTILE_STATE_FIXTURE接线并全量重跑。该环境错误不作为行为反证。测试仍是显式启用的原生集成，尚未接正式CI/打包硬门禁。
-- 证据根：`C:/game/deepseekharness/output/sword-integrated-20260913`，重跑命令test-integrated.ps1；产物、测试、源码锁定见stage-cm4muA/manifest.json。
+- 证据根：`<WORKTREE_ROOT>/deepseekharness/output/sword-integrated-20260913`，重跑命令test-integrated.ps1；产物、测试、源码锁定见stage-cm4muA/manifest.json。
 - 增量安装34文件全部匹配；其余编译JS、包内文件、app.asar/退出修复/供应商/语音/其他Mod文件保持。原生源对照已装screen版本，只有ProjectileGroup和SwordResourceTargets不同；爷爷图集及DLL内嵌一致。
 - 插件SHA256 `3fc28d0135e883333d9129eb03795d456ef04eb845865645095e5c2b3c134b17`；DLL SHA256 `4ac7669b06460975a2f00a8adc2ff9a90259aff9f9f223fdb648fcfee24eb2b1`。备份installed-before-8gFIqq。
 - 启动验证：主进程82628、Runtime66880；Web55857返回200，33145归属本安装Runtime，gateway.ping返回pong:true；活动Profile依赖切换至新哈希恢复归档，34目标和保护文件重新核验一致，无本次启动fatal。
 - 当前应用有意保持运行供测试，星露谷未启动；本轮未结束任何既有进程。不要把运行状态的多进程数叫残留。真实退出验收未在本次新增，之前正常退出证据仍保留，退出实现未变。
 - 没有重制/发布完整安装器或更新旧朋友安装包；只完成当前源码和本机增量交付。报告：docs/testing/SWORD_INTEGRATED_20260913.md。
 
-- 旧实现真实反证：`C:/game/deepseekharness/output/sword-chop-strength-20260912/old-strength.json`，2通过/2失败；失败是目标倒树断言，不是编译或依赖错误。8棵健康树固定测试世界中旧版8击、伤8棵、倒0棵；单树重复计数用例也失败。
+- 旧实现真实反证：`<WORKTREE_ROOT>/deepseekharness/output/sword-chop-strength-20260912/old-strength.json`，2通过/2失败；失败是目标倒树断言，不是编译或依赖错误。8棵健康树固定测试世界中旧版8击、伤8棵、倒0棵；单树重复计数用例也失败。
 - 候选：同测试世界48次原生斧击、触及4棵、实际倒4棵；背包斧头威力未改。高血量测试96击达到上限仍倒0棵时返回未完成；取消后无后续斧击。
 - `final-tests.json`：132通过、0失败、0跳过，涵盖真实Agent/工具注册/Gateway/播放结束后判定/原生执行、召唤后捕鱼和战斗、语音取消/Work/学习相关边界。外部模型和游戏世界为模拟，不替代真实语音游戏验收。
 - 原生控制器229项、作用范围21项、视觉26项通过；Mod编译0警告0错误，TS编译通过。

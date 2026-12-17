@@ -64,15 +64,13 @@
 
 ## 架构
 
-```text
-游戏 / MOD
-    │ 状态、动作与回执
-    ▼
-Game Adapter ── Harness / DeepSeek Harness ── 模型、语音与工具
-                          │
-                          ├─ NPC 交互与存档上下文
-                          └─ Work Orchestrator → 工作 Session / Workspace
-```
+<p align="center">
+  <img src="docs/assets/xiaotangyuan-architecture.svg" width="920" alt="小汤圆跨游戏运行架构">
+</p>
+
+<p align="center">
+  <img src="docs/assets/xiaotangyuan-skill-execution.svg" width="920" alt="小汤圆受限技能执行与修复流程">
+</p>
 
 - **游戏层**：决定游戏事实、可执行动作和操作结果。
 - **Harness 层**：连接 Adapter、插件与桌面宿主，保留请求和结果的可追踪关系。

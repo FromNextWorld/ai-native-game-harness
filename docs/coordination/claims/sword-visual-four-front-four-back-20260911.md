@@ -2,7 +2,7 @@
 
 - Task: current conversation, continuing the established source-unified integration worktree. No other task contacted or dispatched.
 - State: source implemented, regression/build verified; scoped local hot update authorized by “更新把” and completed at 2026-09-11 16:43 +08:00. Installed hash verified; not live-game accepted.
-- Source: `C:/game/ai-native-game-harness-worktrees/source-unified-20260909`, branch `integration/source-unified-20260909`, base HEAD `06a870bcd4bedfadd32f18c133b50e31a3945cd7`. Preserve every pre-existing edit.
+- Source: `<WORKTREE_ROOT>/ai-native-game-harness-worktrees/source-unified-20260909`, branch `integration/source-unified-20260909`, base HEAD `06a870bcd4bedfadd32f18c133b50e31a3945cd7`. Preserve every pre-existing edit.
 
 ## Contract before implementation
 

@@ -2,7 +2,7 @@
 
 - Task ID: `git-maintenance-20260903`
 - 状态：完成，待推送与 PR
-- 分支与 worktree：`feat/public-runtime-integration-20260903` / `F:\game\ai-native-game-harness`
+- 分支与 worktree：`feat/public-runtime-integration-20260903` / `<WORKTREE_ROOT>\ai-native-game-harness`
 - 目标：保留本地遗留成果，接入最新 `origin/main`，按产品模型、游戏动作和桌面测评拆分正式提交并推送 PR。
 - 允许修改：现有 WIP 提交涉及的源码、测试与对应 claim；只做冲突修复、提交拆分和验证所需调整。
 - 共享热点：`apps/desktop/src/main.mjs`、`integrations/xiaotangyuan/desktop.patch.yml`（本任务为用户明确授权的合并管理任务）。

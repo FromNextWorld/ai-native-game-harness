@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="388" viewBox="0 0 1080 388" role="img" aria-labelledby="tt dd" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title id="tt">饥荒联机版 · 小汤圆如何学习抓蝴蝶</title><desc id="dd">模型用已注册的原子动作写成受限 JSON，每项技能最多二十步。找蝴蝶、验证并追击、拾取掉落物。失败时停止，保留执行轨迹，玩家确认修复后可生成新版本。</desc>
+<defs>
+ <linearGradient id="dsh" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#332878"/><stop offset="1" stop-color="#594ABD"/></linearGradient>
+ <linearGradient id="sea" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#163563"/><stop offset="1" stop-color="#225EAC"/></linearGradient>
+ <linearGradient id="pine" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#11444D"/><stop offset="1" stop-color="#126C72"/></linearGradient>
+ <linearGradient id="pearl" x1="20%" y1="0%" x2="60%" y2="100%"><stop stop-color="#FFFFFF"/><stop offset=".65" stop-color="#FCFCFF"/><stop offset="1" stop-color="#DED9FF"/></linearGradient>
+</defs>
+<rect x="0.9" y="0.9" width="1078.2" height="386.2" rx="21" fill="#F9FBFF" stroke="#D6DEF0" stroke-width="1.8"/>
+<text x="30" y="47" font-size="24" fill="#182742" font-weight="700" text-anchor="start">技能示例 · 饥荒联机版</text>
+<text x="1050" y="46" font-size="18" fill="#485B78" font-weight="600" text-anchor="end">每个技能最多 20 步</text>
+<path d="M30 68H1050" fill="none" stroke="#D7DFEE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(185 135) scale(1)">
+<circle cx="0" cy="0" r="42" fill="#EDE8FE"/>
+<g transform="scale(-1,1)">
+<path d="M1-2C12-28 36-33 28-9C27-4 21 0 15 2C35 16 11 35 2 12Z" fill="#B0A7FA" stroke="#463A96" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 5L17 12M1 1L18-12M2-6C2-14 3-17 9-20" fill="none" stroke="#5146A4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="20" cy="-14" r="3.5" fill="#FAF9FF"/>
+</g>
+<g transform="scale(1,1)">
+<path d="M1-2C12-28 36-33 28-9C27-4 21 0 15 2C35 16 11 35 2 12Z" fill="#B0A7FA" stroke="#463A96" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 5L17 12M1 1L18-12M2-6C2-14 3-17 9-20" fill="none" stroke="#5146A4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="20" cy="-14" r="3.5" fill="#FAF9FF"/>
+</g>
+<rect x="-2.5" y="-7" width="5" height="20" rx="2" fill="#40376F" stroke="none" stroke-width="1.5"/>
+<circle cx="0" cy="-6" r="3.5" fill="#40376F"/>
+</g>
+<text x="185" y="211" font-size="22" fill="#5447B7" font-weight="700" text-anchor="middle">寻找蝴蝶</text>
+<text x="185" y="242" font-size="19.5" fill="#485B78" font-weight="500" text-anchor="middle">在玩家附近查找目标</text>
+<g transform="translate(540 135) scale(1)">
+<circle cx="0" cy="0" r="43" fill="#DBEBFF"/>
+<circle cx="0" cy="0" r="25" fill="#2C60AD"/>
+<circle cx="0" cy="0" r="22" fill="#FFFFFF"/>
+<circle cx="0" cy="0" r="15" fill="#2C60AD"/>
+<circle cx="0" cy="0" r="12" fill="#A7C5FA"/>
+<circle cx="0" cy="0" r="6" fill="#244987"/>
+<path d="M0 0L28-28M18-18L18-28 27-36 27-27 35-27 27-18Z" fill="#6896DF" stroke="#233E85" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="540" y="211" font-size="22" fill="#285FC0" font-weight="700" text-anchor="middle">追击目标</text>
+<text x="540" y="242" font-size="19.5" fill="#485B78" font-weight="500" text-anchor="middle">服务器检查目标和距离</text>
+<g transform="translate(895 135) scale(1)">
+<circle cx="0" cy="0" r="43" fill="#D9F3EC"/>
+<path d="M-29-5H29L21 24H-20Z" fill="#8CDEC2" stroke="#07675B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-16-5C-16-37 16-37 16-5M0-5v20m-14-17 4 17m24-17-4 17" fill="none" stroke="#07675B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-33" y="-7" width="66" height="9" rx="3" fill="#FFFFFF" stroke="#087367" stroke-width="2.3"/>
+<path d="M21-32l3 6 6 3-6 3-3 6-3-6-6-3 6-3Z" fill="#FFFFFF" stroke="#0F7A6D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="895" y="211" font-size="22" fill="#08756C" font-weight="700" text-anchor="middle">拾取掉落物</text>
+<text x="895" y="242" font-size="19.5" fill="#485B78" font-weight="500" text-anchor="middle">放进小汤圆的容器</text>
+<path d="M251 135H472" stroke="#5447B7" stroke-width="2.6" stroke-linecap="round" fill="none" stroke-dasharray="none"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(472 135) rotate(0)" fill="none" stroke="#5447B7" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="361.5" y="121" font-size="18" fill="#485B78" font-weight="500" text-anchor="middle">返回目标 ID</text>
+<path d="M609 135H828" stroke="#08756C" stroke-width="2.6" stroke-linecap="round" fill="none" stroke-dasharray="none"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(828 135) rotate(0)" fill="none" stroke="#08756C" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="718.5" y="121" font-size="18" fill="#485B78" font-weight="500" text-anchor="middle">返回击杀位置</text>
+<rect x="25" y="266" width="1030" height="101" rx="15" fill="#FFF3E2" stroke="none" stroke-width="1.5"/>
+<text x="177" y="308" font-size="21" fill="#9A500D" font-weight="700" text-anchor="middle">目标消失或容器已满</text>
+<text x="177" y="340" font-size="18" fill="#182742" font-weight="500" text-anchor="middle">立即停止后续动作</text>
+<text x="540" y="308" font-size="21" fill="#9A500D" font-weight="700" text-anchor="middle">记录执行轨迹</text>
+<text x="540" y="340" font-size="18" fill="#182742" font-weight="500" text-anchor="middle">保留失败步骤、参数与报错</text>
+<text x="898" y="308" font-size="21" fill="#9A500D" font-weight="700" text-anchor="middle">玩家确认修复</text>
+<text x="898" y="340" font-size="18" fill="#182742" font-weight="500" text-anchor="middle">生成新版技能，保留旧版</text>
+<path d="M348 318H391" stroke="#C36E1C" stroke-width="2.6" stroke-linecap="round" fill="none" stroke-dasharray="none"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(391 318) rotate(0)" fill="none" stroke="#C36E1C" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M695 318H739" stroke="#C36E1C" stroke-width="2.6" stroke-linecap="round" fill="none" stroke-dasharray="none"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(739 318) rotate(0)" fill="none" stroke="#C36E1C" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

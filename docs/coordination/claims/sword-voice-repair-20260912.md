@@ -15,7 +15,7 @@
 - Incremental install completed (44 exact files, no full reinstall, no Git submission). Fresh normal startup verified 44/44 hashes, matching Profile/recovery archive, Web HTTP 200, and installed Runtime-owned 33145 listener. Visual Mod unchanged. No keys/model/cloud/save mutations.
 - Full core suite is 335/336, with unrelated existing DST temporary-directory rename EPERM also failing isolated rerun (8/9); not reported as full pass.
 - Real microphone/model/game summon acceptance remains pending. Current loaded profile covered; old dormant self-hosted profile and old full installers are not upgraded. No global reply-first, arbitrary projectile-learning acceptance or automated release gate is claimed.
-- Detailed evidence, commands and limitations: `docs/testing/SWORD_VOICE_REPAIR_20260912.md`; frozen install evidence: `C:/game/deepseekharness/output/sword-voice-repair-20260912/stage-HTEiFv/`.
+- Detailed evidence, commands and limitations: `docs/testing/SWORD_VOICE_REPAIR_20260912.md`; frozen install evidence: `<WORKTREE_ROOT>/deepseekharness/output/sword-voice-repair-20260912/stage-HTEiFv/`.
 - Deployment window released. No cross-task messages or delegation occurred.
 
 ## Reopened — 2026-09-12 16:40 Beijing: real barge-in crash

@@ -3,7 +3,7 @@
 ## 当前结论
 
 这是同一个产品的源码整合，不是新增产品分支。整合工作区：
-`C:/game/ai-native-game-harness-worktrees/source-unified-20260909`。
+`<WORKTREE_ROOT>/ai-native-game-harness-worktrees/source-unified-20260909`。
 后续本轮修复以此工作区为准；原 player-help、voice-diagnostics 和 main 保留，不覆盖、不提交、不推送。
 私有账号/服务插件仍在私有仓库组合，未复制到公开核心。
 

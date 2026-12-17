@@ -1,8 +1,8 @@
 param([switch]$Apply)
 $ErrorActionPreference = 'Stop'
 $repo = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../..'))
-$appDir = 'C:/Users/10354/AppData/Local/Programs/AI Native Game Harness'
-$profileRoot = 'C:/Users/10354/AppData/Roaming/AI Native Game Harness 商业版'
+$appDir = Join-Path $env:LOCALAPPDATA 'Programs/AI Native Game Harness'
+$profileRoot = Join-Path $env:APPDATA $(if ($env:AGH_PROFILE_DIR) { $env:AGH_PROFILE_DIR } else { 'AI Native Game Harness' })
 $archive = Join-Path $appDir 'resources/plugins/qimidandapigu-dsh-work-orchestrator-0.1.3.tgz'
 $stage = Join-Path $repo ('.artifacts/audit-local-update-' + (Get-Date -Format 'yyyyMMdd-HHmmss'))
 New-Item -ItemType Directory -Path $stage | Out-Null

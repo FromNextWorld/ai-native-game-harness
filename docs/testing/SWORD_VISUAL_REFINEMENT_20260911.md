@@ -46,9 +46,9 @@
 ## 复现命令（统一工作区根目录）
 
 ```powershell
-$dotnetPath = 'C:/Users/10354/.cache/dotnet-sdk/dotnet.exe'
+$dotnetPath = '%USERPROFILE%/.cache/dotnet-sdk/dotnet.exe'
 # 应失败：23 项新规格断言
-& $dotnetPath run --project games/stardew-valley/tests/projectile-visuals/ProjectileVisuals.Tests.csproj -c Release -p:CombatSource=C:/game/ai-native-game-harness-worktrees/source-unified-20260909/.artifacts/sword-visual-20260911/baseline
+& $dotnetPath run --project games/stardew-valley/tests/projectile-visuals/ProjectileVisuals.Tests.csproj -c Release -p:CombatSource=<WORKTREE_ROOT>/ai-native-game-harness-worktrees/source-unified-20260909/.artifacts/sword-visual-20260911/baseline
 # 应通过：候选生产源；同时捕获实际 Draw 参数
 & $dotnetPath run --project games/stardew-valley/tests/projectile-visuals/ProjectileVisuals.Tests.csproj -c Release -- --capture .artifacts/sword-visual-20260911/draw-capture.json
 & ./games/stardew-valley/tests/projectile-visuals/render-capture.ps1 -CapturePath .artifacts/sword-visual-20260911/draw-capture.json -OutputPath .artifacts/sword-visual-20260911/native-draw-preview.png

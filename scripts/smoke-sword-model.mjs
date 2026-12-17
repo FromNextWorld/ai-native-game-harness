@@ -49,7 +49,7 @@ try {
   const roleInstructions = process.env.SWORD_POLICY_PROBE === '1' ? '玩家要求执行游戏动作不是角色扮演。必须实际调用本轮提供的对应游戏工具，不能仅用文字描述动作。优先使用现成专用工具；专用工具不依赖已学习技能列表，列表为空也不必新建技能。没有工具调用及明确成功回执就不能说已召唤、已完成或已收回。' : undefined
   const start = await rpc('chat.send', { text: '释放万剑归宗。', context: { saveId, location: 'Farm', roleInstructions } })
   proof.results.push(start)
-  let compressed = readFileSync(join('C:/Users/10354/AppData/Roaming/AI Native Game Harness 商业版/dsh-home/sessions/--C-Users-10354-AppData-Roaming-AI~0020Native~0020Game~0020Harness~0020~5546~4E1A~7248--', start.sessionId, 'session.jsonl.zstd'))
+  const sessionRoot = process.env.AGH_SESSIONS_DIR; assert(sessionRoot, 'Set AGH_SESSIONS_DIR to the local DSH sessions scope directory'); let compressed = readFileSync(join(sessionRoot, start.sessionId, 'session.jsonl.zstd'))
   let history = ''
   while (compressed.length) {
     const frame = zstdDecompressSync(compressed, { info: true })

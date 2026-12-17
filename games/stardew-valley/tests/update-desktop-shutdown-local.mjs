@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url'
 const repo = fileURLToPath(new URL('../../../', import.meta.url))
 const require = createRequire(import.meta.url)
 const asar = require(join(repo, 'node_modules/.pnpm/@electron+asar@3.4.1/node_modules/@electron/asar'))
-const target = 'C:/Users/10354/AppData/Local/Programs/AI Native Game Harness/resources/app.asar'
+const target = join(process.env.LOCALAPPDATA || '', 'Programs/AI Native Game Harness/resources/app.asar')
 const changed = 'src/dsh-product-runtime.mjs'
 const stage = mkdtempSync(join(repo, '.artifacts/desktop-shutdown-update-'))
 const normalize = text => text.replace(/\r\n/g, '\n')

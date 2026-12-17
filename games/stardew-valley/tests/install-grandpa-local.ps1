@@ -1,11 +1,14 @@
 $ErrorActionPreference = 'Stop'
-$root = 'C:\game\ai-native-game-harness-worktrees\player-help-20260907'
+$root = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../..'))
 $stage = Join-Path $root '.artifacts/grandpa-install-20260908'
-$app = 'C:\Users\10354\AppData\Local\Programs\AI Native Game Harness'
+$app = Join-Path $env:LOCALAPPDATA 'Programs\AI Native Game Harness'
 if (Get-Process | Where-Object { $_.ProcessName -match 'Stardew|Harness|SMAPI' }) { throw '请先退出应用和星露谷。' }
-$profileLink = 'C:\Users\10354\AppData\Roaming\AI Native Game Harness 商业版\dsh-home\profiles\web\node_modules\@qimidandapigu\dsh-xiaotangyuan-game'
+$profileDir = if ($env:AGH_PROFILE_DIR) { $env:AGH_PROFILE_DIR } else { 'AI Native Game Harness' }
+$profileBase = Join-Path $env:APPDATA "$profileDir\dsh-home\profiles\web\node_modules"
+$profileLink = Join-Path $profileBase '@qimidandapigu\dsh-xiaotangyuan-game'
 $profile = (Get-Item -LiteralPath $profileLink).Target
-if (!$profile -or !$profile.StartsWith('C:\Users\10354\AppData\Roaming\AI Native Game Harness 商业版\dsh-home\profiles\web\node_modules\.pnpm\')) { throw 'Unexpected plugin target' }
+$pnpmPrefix = (Join-Path $profileBase '.pnpm') + '\'
+if (!$profile -or !$profile.StartsWith($pnpmPrefix, [StringComparison]::OrdinalIgnoreCase)) { throw 'Unexpected plugin target' }
 $relative = @('gateway/game-gateway.js', 'tools/skill-tools.js', 'tools/sword-formation-tools.js', 'runtime/tasks/sword-formation.js')
 $entries = @()
 foreach ($rel in $relative) {

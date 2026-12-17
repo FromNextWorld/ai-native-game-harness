@@ -20,7 +20,7 @@
 ```powershell
 pnpm --filter @qimidandapigu/dsh-xiaotangyuan-game run check
 node scripts/repair-sword-deployment.mjs prepare
-# 正常退出商业版后，传入 prepare 返回的确切目录：
+# 正常退出桌面正式版后，传入 prepare 返回的确切目录：
 node scripts/repair-sword-deployment.mjs install <prepared-directory>
 node scripts/repair-sword-deployment.mjs verify
 ```
@@ -49,5 +49,5 @@ node scripts/smoke-sword-model.mjs
 - 180 项源码测试通过；`git diff --check` 无空白错误。
 - 首轮修复已安装，备份 `.artifacts/sword-deployment-vqMjqF/backup`：两处安装目录各 49 个 JS 完全一致；重启后重复核验通过。
 - 首次真实 MiniMax-M3 测试出现不调用工具的问题；使用候选动作提示的连续三次隔离测试均真实调用了 `stardew.projectiles_create`，但回执由模拟 Adapter 提供，不是真实星露谷效果。
-- 最终提示与文字收回修复已准备在 `.artifacts/sword-deployment-kBv09b`，尚未安装：商业版仍在运行，已请用户正常退出。退出后 install 此目录，重启，再不加 `SWORD_POLICY_PROBE` 跑默认完整冒烟。
-- 已启动商业版用于验证并保留运行，没有常驻测试脚本，没有提交、推送或修改共享打包入口。
+- 最终提示与文字收回修复已准备在 `.artifacts/sword-deployment-kBv09b`，尚未安装：桌面正式版仍在运行，已请用户正常退出。退出后 install 此目录，重启，再不加 `SWORD_POLICY_PROBE` 跑默认完整冒烟。
+- 已启动桌面正式版用于验证并保留运行，没有常驻测试脚本，没有提交、推送或修改共享打包入口。

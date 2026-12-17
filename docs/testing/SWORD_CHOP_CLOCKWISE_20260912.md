@@ -40,7 +40,7 @@
 
 ## 产物与更新保护
 
-证据目录：`C:/game/deepseekharness/output/sword-chop-clockwise-20260912`。
+证据目录：`<WORKTREE_ROOT>/deepseekharness/output/sword-chop-clockwise-20260912`。
 
 - `baseline/`：4个原生文件及旧 TS 编排；`regression-old-handoff.json` 为旧失败记录。
 - `final-tests.json`：最终121项；`candidate-dist/`：独立 TS 输出。

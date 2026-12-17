@@ -2,7 +2,7 @@
 
 - Task ID: `stardew-082-selective-integration-20260904`
 - 状态：完成，待合并到本地 `main`
-- 分支与 worktree：`integrate/stardew-0.8.2` / `C:\game\ai-native-game-harness-worktrees\integrate-stardew-0.8.2`
+- 分支与 worktree：`integrate/stardew-0.8.2` / `<WORKTREE_ROOT>\ai-native-game-harness-worktrees\integrate-stardew-0.8.2`
 - 目标：将 `origin/codex/stardew-harness-port-0.8.2` 中确认需要的星露谷玩法、表现、Adapter 与语音修复合并到本地 `main`。
 - 允许修改：
   - `games/stardew-valley/**`

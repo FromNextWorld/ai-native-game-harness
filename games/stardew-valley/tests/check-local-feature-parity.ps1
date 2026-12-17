@@ -1,5 +1,5 @@
 param(
-    [string]$ProfileRoot = (Join-Path $env:APPDATA 'AI Native Game Harness 商业版'),
+    [string]$ProfileRoot = (Join-Path $env:APPDATA ($(if ($env:AGH_PROFILE_DIR) { $env:AGH_PROFILE_DIR } else { 'AI Native Game Harness' }))),
     [string]$GameRoot = 'C:/steam/steamapps/common/Stardew Valley'
 )
 $ErrorActionPreference = 'Stop'

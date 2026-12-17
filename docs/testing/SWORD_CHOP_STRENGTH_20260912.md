@@ -4,7 +4,7 @@
 
 后续状态（2026-09-13）：**增强已与较新的实时状态/停止反馈修复整合，并安装到本机。** 174项联合插件回归通过，Runtime/Web/Gateway就绪；真实麦克风、游戏倒树/鱼掉落/怪物伤害验收未做。完整证据见同目录 `SWORD_INTEGRATED_20260913.md`。下文候选哈希和“待安装”为9月12日历史，不应再用旧候选覆盖当前安装。不提交、不推送、不重制整包安装器。
 
-当前分支：`integration/source-unified-20260909`，目录 `C:/game/ai-native-game-harness-worktrees/source-unified-20260909`。不覆盖其他已有修改。
+当前分支：`integration/source-unified-20260909`，目录 `<WORKTREE_ROOT>/ai-native-game-harness-worktrees/source-unified-20260909`。不覆盖其他已有修改。
 
 ## 原因与变化
 
@@ -18,7 +18,7 @@
 
 ## 测试证据
 
-证据目录：`C:/game/deepseekharness/output/sword-chop-strength-20260912`。
+证据目录：`<WORKTREE_ROOT>/deepseekharness/output/sword-chop-strength-20260912`。
 
 |证据|结果|边界|
 |---|---|---|
@@ -35,7 +35,7 @@
 原生桥接显式启用方式（在仓库根目录，候选原生测试DLL已编译）：
 
 ```powershell
-$env:AGH_PROJECTILE_BRIDGE='C:/game/deepseekharness/output/sword-chop-strength-20260912/native/ProjectileVisuals.Tests.dll'
+$env:AGH_PROJECTILE_BRIDGE='<WORKTREE_ROOT>/deepseekharness/output/sword-chop-strength-20260912/native/ProjectileVisuals.Tests.dll'
 pnpm --filter @qimidandapigu/dsh-xiaotangyuan-game exec vitest run test/sword-strength-native.test.ts test/sword-handoff-native.test.ts test/sword-reply-production.test.ts
 ```
 
@@ -44,7 +44,7 @@ pnpm --filter @qimidandapigu/dsh-xiaotangyuan-game exec vitest run test/sword-st
 ## 部署候选与保护
 
 - 计划34个文件：4模块的JS/声明/映射，在Runtime和活动Profile各一份（32），插件恢复归档（1），Steam Mod DLL（1）。
-- 候选目录：`C:/game/deepseekharness/output/sword-chop-strength-20260912/stage-dchG2B`。
+- 候选目录：`<WORKTREE_ROOT>/deepseekharness/output/sword-chop-strength-20260912/stage-dchG2B`。
 - 插件归档SHA256：`7b72169657559dc0cb2d4a155dbab420b43b1ee68816009485d31c48e4f1f20c`。
 - Mod DLL SHA256：`db5cdec33f2276c0b34c8edfdacb603049bc3256a5329b8d7f030c95e3a617f3`。
 - `native-source-verification.json`：53原生C#文件对照爷爷快照，差异仅此前4文件及本轮SwordResourceTargets；此前Client/Geometry/Renderer保留，图集与候选DLL内嵌一致。安装清单共锁定59个源码/资源。

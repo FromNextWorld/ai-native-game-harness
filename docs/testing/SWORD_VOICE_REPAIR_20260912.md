@@ -53,7 +53,7 @@ node --test test/asr-bridge-roundtrip.test.mjs
 
 ## 安装证据及可复现步骤
 
-本任务产物根目录：`C:/game/deepseekharness/output/sword-voice-repair-20260912`。
+本任务产物根目录：`<WORKTREE_ROOT>/deepseekharness/output/sword-voice-repair-20260912`。
 
 - `baseline/`：改动前的核心和私有目标文件。判定策略旧编译文件保留在核心仓库原 `dist`；候选编译使用独立 outDir，没有覆盖它。
 - `candidate/core-dist/`、`candidate/private-dist/`：两侧 TypeScript 编译输出。
@@ -64,7 +64,7 @@ node --test test/asr-bridge-roundtrip.test.mjs
 - `stage-HTEiFv/runtime-verification.json`：真实进程、Web 200、33145、新启动日志、恢复包引用与安装后 44 项校验。
 
 ```powershell
-# C:/game/deepseekharness
+# <WORKTREE_ROOT>/deepseekharness
 node output/sword-voice-repair-20260912/prepare-update.mjs
 node output/sword-voice-repair-20260912/install-update.mjs
 node output/sword-voice-repair-20260912/verify-installed.mjs --live

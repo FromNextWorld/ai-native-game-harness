@@ -2,7 +2,7 @@
 
 - User explicitly requests auditing all completed-but-not-installed work and installing the updates locally. This authorizes scoped integration and Desktop restart; no GitHub publication, cloud changes or cross-task messages.
 - Current task integrates only verified pending native settings, MiniMax reasoning defaults and ONI water feedback into the established source-unified public/private worktrees, preserving their pre-existing work.
-- Deployment inventory: current installed app is C:/Users/10354/AppData/Local/Programs/AI Native Game Harness; older @ai-native-game-harnessdesktop installation is not the running target. Stardew is running and will not be killed or overwritten. ONI is not running.
+- Deployment inventory: current installed app is %USERPROFILE%/AppData/Local/Programs/AI Native Game Harness; older @ai-native-game-harnessdesktop installation is not the running target. Stardew is running and will not be killed or overwritten. ONI is not running.
 - No concurrent package/update process found in read-only process inspection. No other task was contacted.
 - Baseline: source-unified reconciliation ID 4598f1cabc212f54c394eff3e7a85359b0eb940f77a3a326dbecfc8a3d30bbca. Prior source reconciliation confirms learning boundary and Grandpa graphics are already installed; do not downgrade them.
 - Scope: main.mjs's native UI wiring + new UI plugin/helper/tests, MiniMax desktop defaults/routing and regression tests, ONI water source/adapter/tests, local source build/composition and scoped installed update, this claim and acceptance report.

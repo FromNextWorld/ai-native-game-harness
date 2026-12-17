@@ -1,7 +1,7 @@
 # 三款游戏辅助功能实施与验收
 
 本文件记录 2026-09-07 的独立工作区改动，不代表已安装或真实游戏通过。
-源码：`C:/game/ai-native-game-harness-worktrees/player-help-20260907`。
+源码：`<WORKTREE_ROOT>/ai-native-game-harness-worktrees/player-help-20260907`。
 基线：06a870b + 20260907 已封存 public candidate 的 447 个源码文件。
 基线内已有的改动不是本轮新功能。未提交、未推送、未覆盖安装版。
 

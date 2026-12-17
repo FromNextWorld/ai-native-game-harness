@@ -45,16 +45,16 @@ dsh: fatal load failure: Error: 玩家打断了语音回复
 核心包目录执行：
 
 ```powershell
-$env:AGH_SPEECH_BASELINE='C:/game/deepseekharness/output/sword-voice-repair-20260912/barge-in-followup/speech-controller.before.ts'
+$env:AGH_SPEECH_BASELINE='<WORKTREE_ROOT>/deepseekharness/output/sword-voice-repair-20260912/barge-in-followup/speech-controller.before.ts'
 pnpm exec vitest run test/speech-process-cancellation.test.ts
 # 上述环境变量仅用于隔离旧实现；候选测试在不设该变量的新进程执行。
 pnpm exec vitest run test/speech-process-cancellation.test.ts test/speech-controller.test.ts test/sword-reply-production.test.ts test/asr-retry-regression.test.ts test/work-voice-timing.test.ts test/sword-recall.test.ts test/gateway-lifecycle.test.ts test/game-session-lifecycle.test.ts test/learning-intent-boundary.test.ts test/sword-formation.test.ts test/game-action-policy.test.ts
-pnpm exec tsc -p tsconfig.json --outDir C:/game/deepseekharness/output/sword-voice-repair-20260912/barge-in-followup/candidate-dist
+pnpm exec tsc -p tsconfig.json --outDir <WORKTREE_ROOT>/deepseekharness/output/sword-voice-repair-20260912/barge-in-followup/candidate-dist
 ```
 
 ## 产物与部署边界
 
-产物目录：`C:/game/deepseekharness/output/sword-voice-repair-20260912/barge-in-followup`。
+产物目录：`<WORKTREE_ROOT>/deepseekharness/output/sword-voice-repair-20260912/barge-in-followup`。
 
 - `speech-controller.before.ts` SHA256：`5A4535FB573AA0B6859AC4AA4124AB51C287243FBA2833E48C4D305986C7FF3F`。
 - `regression-old.json` 保存真实旧进程失败；`regression-candidate.json` 保存 114 项候选通过。

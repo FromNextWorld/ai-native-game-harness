@@ -16,7 +16,7 @@
 
 ## 反证
 
-证据目录：`C:/game/deepseekharness/output/pending-integration-20260913`。
+证据目录：`<WORKTREE_ROOT>/deepseekharness/output/pending-integration-20260913`。
 
 | 当前旧实现 | 结果与失败原因 |
 | --- | --- |

@@ -6,7 +6,7 @@
 
 ## 反证和验证
 
-- 根目录：`C:/game/deepseekharness/output/sword-idle-hud-20260913`。
+- 根目录：`<WORKTREE_ROOT>/deepseekharness/output/sword-idle-hud-20260913`。
 - `test-old-hud.ps1` + `old-hud.log`：冻结的强力档原生代码33通过、4项因“闲置文字或背景常驻”断言失败。首次旧用例等待60帧略少于原生返回动画的1秒，未到ready，记录为old-hud-initial.log；改为足够帧数后重跑，四例都因目标行为失败，而非编译/依赖错误。
 - 候选：原生绘制37通过；控制器229、范围21通过；TS相关联合回归185通过、0失败、0跳过；TS和Mod构建成功，Mod0警告0错误。
 - 四条新用例覆盖无剑取消的冷却结束、环绕/收回结束、战斗完成、爷爷浇水返回。断言真实Draw绘制调用中没有文字和背景，并检查实际GameObservationBuilder仍报告ready及hudVisible=false。

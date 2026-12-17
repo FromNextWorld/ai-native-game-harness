@@ -2,7 +2,7 @@
 
 - Task ID: `product-model-binding-20260831`
 - 状态：完成（已整理为独立提交，待推送与 PR）
-- 分支与 worktree：`feat/public-runtime-integration-20260903` / `F:\game\ai-native-game-harness`
+- 分支与 worktree：`feat/public-runtime-integration-20260903` / `<WORKTREE_ROOT>\ai-native-game-harness`
 - 目标：把产品版的工作模型固定为智谱 GLM-5.2 最大思考，把游戏文字、语音与截图理解固定为 GLM-5V-Turbo。
 - 允许修改：
   - `plugins/xiaotangyuan-game/src/config.ts`

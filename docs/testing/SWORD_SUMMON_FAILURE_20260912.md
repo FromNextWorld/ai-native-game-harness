@@ -49,8 +49,8 @@
 
 ## 原始证据位置与读取口径
 
-- `C:/Users/10354/AppData/Roaming/StardewValley/ErrorLogs/SMAPI-latest.txt`。
-- `C:/Users/10354/AppData/Roaming/AI Native Game Harness 商业版/logs/runtime.log`：786–849 行相关错误/诊断；不输出无关学习/观察快照。
+- `%USERPROFILE%/AppData/Roaming/StardewValley/ErrorLogs/SMAPI-latest.txt`。
+- `%USERPROFILE%/AppData/Roaming/AI Native Game Harness/logs/runtime.log`：786–849 行相关错误/诊断；不输出无关学习/观察快照。
 - 同 Profile 的 `dsh-home/diagnostics/errors-2026-09-11.jsonl`：3–6 行为两轮流式/降级识别失败。
 - 同 Profile 的 `dsh-home/sessions/.../game-stardew-valley-b53135b2178cef9371c96508/session.jsonl.zstd`：seq 799、813–815、825。该文件是多帧 Zstd，单次 one-shot 解压只返回首帧 header；本轮按每帧 `engine.bytesWritten` 推进读取了全部 581 条记录，没有改写 Session。
 - 源码/安装文件只读核验及人工静音探测均已退出。未创建子代理、未联系其他任务；保留用户已运行的 Harness。

@@ -2,7 +2,7 @@
 
 - Task ID: `docs-product-boundary-20260902`
 - 状态：完成
-- 分支与 worktree：`task/docs-product-boundary-20260902` / `C:\game\ai-native-game-harness-worktrees\automated-acceptance`
+- 分支与 worktree：`task/docs-product-boundary-20260902` / `<WORKTREE_ROOT>\ai-native-game-harness-worktrees\automated-acceptance`
 - 目标：更新公共文档与官网 HTML，解释开源本地核心和可选产品服务的边界，不引入私有仓库依赖或源码。
 - 允许修改：
   - `README.md`

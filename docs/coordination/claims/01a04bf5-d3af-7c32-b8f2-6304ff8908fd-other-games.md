@@ -2,7 +2,7 @@
 
 - Task ID: `01a04bf5-d3af-7c32-b8f2-6304ff8908fd`
 - 状态：开发中，等待任务本人补充
-- 分支与 worktree：`main` / `C:\game\ai-native-game-harness`（共享目录）
+- 分支与 worktree：`main` / `<WORKTREE_ROOT>\ai-native-game-harness`（共享目录）
 - 目标：检查并完善饥荒与缺氧接入。
 - 建议允许修改：
   - `games/dont-starve-together/**`

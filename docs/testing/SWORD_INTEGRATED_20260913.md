@@ -4,15 +4,15 @@
 
 ## 整合内容
 
-- 在 `C:/game/ai-native-game-harness-worktrees/source-unified-20260909` 保留砍树增强：默认8崽，每崽最多12次原生斧击、最多集中处理4棵合格普通成年树，以实际倒树数汇报。保留原生斧头能力/掉落、树桩及受保护树，不保证所有游戏条件下必倒4棵。
-- 从 `C:/game/deepseekharness/.artifacts/sword-screen-merged-20260912` 的验证源码和原始基线三方合并：HUD冷却/可见状态、两路观察、当前与历史上下文状态隔离、注册工具与两路Gateway急停的真实回执文案。
+- 在 `<WORKTREE_ROOT>/ai-native-game-harness-worktrees/source-unified-20260909` 保留砍树增强：默认8崽，每崽最多12次原生斧击、最多集中处理4棵合格普通成年树，以实际倒树数汇报。保留原生斧头能力/掉落、树桩及受保护树，不保证所有游戏条件下必倒4棵。
+- 从 `<WORKTREE_ROOT>/deepseekharness/.artifacts/sword-screen-merged-20260912` 的验证源码和原始基线三方合并：HUD冷却/可见状态、两路观察、当前与历史上下文状态隔离、注册工具与两路Gateway急停的真实回执文案。
 - 保留原有顺时针4正4背单剑、preview条件接续及原60秒时限、首轮正常回复/播放完成后的动作判断、紧急停止、语音取消、Work和学习边界。捕鱼仍最多3次原生抽取，战斗伤害不变。
 - 生产文件：ProjectileGroup、SwordResourceTargets、StardewGameAdapter、GameObservationBuilder、ModEntry；TS剑阵编排、Gateway、SkillTools/SwordTools、game-context、projectile-live-state、context-history和game-agent-session。另合并对应测试。app.asar、Desktop共享入口、依赖/锁文件、供应商配置、Key、账户和存档未改。
 - 17文件三方合并计划和前态备份在证据根的merge-plan.json及before/。其中screen基线测试Program后来附加了RED断言：仅移除该明确段落即可精确恢复其记录的原SHA256，再进行合并；未把哈希不符视作可忽略。
 
 ## 自动化证据
 
-证据根：`C:/game/deepseekharness/output/sword-integrated-20260913`。
+证据根：`<WORKTREE_ROOT>/deepseekharness/output/sword-integrated-20260913`。
 
 |阶段|结果|边界|
 |---|---|---|

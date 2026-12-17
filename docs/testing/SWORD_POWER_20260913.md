@@ -21,7 +21,7 @@
 
 ## 回归证据
 
-证据目录：`C:/game/deepseekharness/output/sword-power-20260913`。
+证据目录：`<WORKTREE_ROOT>/deepseekharness/output/sword-power-20260913`。
 
 - `snapshot.ps1`：冻结本轮前的Combat与TS源码；已安装插件3fc28d01...、DLL4ac7669b...与上轮整合匹配。
 - `test-old.ps1` / `old-power.json`：冻结旧原生代码编译成功；三项目标断言均失败（4棵而非8棵、3次而非8次、64点而非320点）。不是依赖或编译失败。

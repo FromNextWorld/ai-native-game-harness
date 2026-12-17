@@ -20,7 +20,7 @@ export default {
   },
   publish: [{
     provider: 'generic',
-    url: 'https://github.com/qimidandapigu/ai-native-game-harness/releases/download/desktop-updates',
+    url: 'https://github.com/FromNextWorld/ai-native-game-harness/releases/download/desktop-updates',
   }],
   files: [
     'src/**/*',
